@@ -11,7 +11,8 @@ class Post extends Model
 {
     use HasFactory;
 
-    protected $fillable = ['uname', 'title', 'text'];
+    protected $primaryKey='u_id';
+    protected $fillable = ['uname', 'title', 'text','u_id','solution'];
 
 }
 

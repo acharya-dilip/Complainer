@@ -23,7 +23,7 @@ class StoreSearchPostRequest extends FormRequest
     public function rules(): array
     {
         return [
-            'uname' => ['required','max:25','min:5'],
+            'u_id' => ['required'],
         ];
     }
 }
